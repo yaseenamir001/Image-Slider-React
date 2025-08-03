@@ -1,0 +1,24 @@
+.app-bg {
+  background: linear-gradient(135deg, #0d0d0d, #1a1a1a, #0d0d0d);
+}
+
+.slider-container {
+  width: 100%;
+  max-width: 900px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.slider-carousel {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.2);
+  aspect-ratio: 16/9;
+}
+
+.slider-image {
+  width: 100%;
+  height: 100%;
+  /* height: 500px; */
+  object-fit: cover;
+  filter: brightness(90%);
+}
